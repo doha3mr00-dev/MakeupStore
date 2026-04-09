@@ -1,0 +1,25 @@
+<?php
+$products = [
+    ["name" => "Lip Product", "price" => 80, "image" => "img1.jpeg", "category" => "Lips", "desc" => "A nourishing lip balm that provides a soft touch and a natural glow for daily wear."],
+    ["name" => "Lipstick", "price" => 100, "image" => "img2.jpeg", "category" => "Lips", "desc" => "Richly pigmented lipstick with a creamy formula for full coverage and a stunning finish."],
+    ["name" => "Mascara", "price" => 120, "image" => "img3.jpeg", "category" => "Eyes", "desc" => "Lengthening and volumizing mascara with a clump-free formula to define your lashes."],
+    ["name" => "Lip Linear", "price" => 60, "image" => "img4.jpeg", "category" => "Lips", "desc" => "A precision lip liner to help you shape and define your lips for a perfect pout."],
+    ["name" => "Setting Spray", "price" => 150, "image" => "img5.jpeg", "category" => "Face", "desc" => "A lightweight setting spray that locks your makeup in place for hours of wear."],
+    ["name" => "Eyelash Curler", "price" => 200, "image" => "img6.jpeg", "category" => "Eyes", "desc" => "Professional-grade tool to lift and curl lashes for an eye-opening effect."],
+    ["name" => "Sun Screen", "price" => 400, "image" => "img7.jpeg", "category" => "Face", "desc" => "High-protection sunscreen that guards against UV rays and prevents skin pigmentation."],
+    ["name" => "Highliter", "price" => 220, "image" => "img8.jpeg", "category" => "Face", "desc" => "A pearlescent highlighter to illuminate your features and provide a healthy glow."],
+    ["name" => "Toner", "price" => 400, "image" => "img9.jpeg", "category" => "Face", "desc" => "Refreshing toner that helps tighten pores and balance skin after cleansing."],
+    ["name" => "Powder", "price" => 180, "image" => "img10.jpeg", "category" => "Face", "desc" => "Pressed powder to set makeup and reduce shine for a smooth, velvet finish."],
+    ["name" => "MAC Powder Blush", "price" => 130, "image" => "img11.jpeg", "category" => "Face", "desc" => "A soft powder blush that gives your cheeks a natural, long-lasting flush of color."],
+    ["name" => "Bronzer", "price" => 1080, "image" => "img12.jpeg", "category" => "Face", "desc" => "Premium bronzer that adds warmth and definition to your facial contours."],
+    ["name" => "Concealer", "price" => 140, "image" => "img13.jpeg", "category" => "Face", "desc" => "High-coverage concealer for dark circles and imperfections with a natural finish."],
+    ["name" => "Foundation", "price" => 200, "image" => "img14.jpeg", "category" => "Face", "desc" => "Evens out skin tone and covers blemishes with a lightweight, breathable feel."],
+    ["name" => "Primer", "price" => 250, "image" => "img15.jpeg", "category" => "Face", "desc" => "Smooths the skin's surface and prepares it for makeup to ensure longer wear."],
+    ["name" => "Moisturizer", "price" => 500, "image" => "img16.jpeg", "category" => "Face", "desc" => "Rich moisturizing cream that deeply nourishes and protects the skin from dryness."],
+    ["name" => "Eyeshadwo", "price" => 450, "image" => "img17.jpeg", "category" => "Eye", "desc" => "An eyeshadow palette with versatile shades suitable for both day and night looks."],
+    ["name" => "Makeup Brushes", "price" => 300, "image" => "img18.jpeg", "category" => "Face and Eyes", "desc" => "Set of soft, professional brushes for precise and easy makeup application."],
+    ["name" => "BeautyBlender", "price" => 80, "image" => "img19.jpeg", "category" => "Face", "desc" => "High-quality blending sponge for a seamless application of foundation and concealer."],
+    ["name" => "Eyeliner", "price" => 100, "image" => "img20.jpeg", "category" => "Eyes", "desc" => "Deep black eyeliner with a fine tip for drawing sharp, perfect lines."],
+    ["name" => "Kajal", "price" => 100, "image" => "img21.jpeg", "category" => "Eyes", "desc" => "Traditional kajal with a soft formula and intense black color that lasts all day."],
+];
+?>
